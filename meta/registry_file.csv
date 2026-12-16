@@ -52,16 +52,25 @@ bnm_msb,2026-08-01 05:05:35,msb_1_18.csv,,68aed20b7cbe02f680463b88dc083e3632e825
 bnm_msb,2026-08-01 05:06:17,msb_1_24.csv,,784afee0943c3ef7ac4901871149a04bf4047ccc514d1dc47586687476187e2d,,,2026-07-31,sources/bnm/data/_vintage_log.csv
 bnm_msb,2026-08-01 05:06:27,msb_1_25.csv,,b496008739cdb9f9a858c92abb14f161068516077784922c6bc19a53af85a8f0,,,2026-07-31,sources/bnm/data/_vintage_log.csv
 cpi,2018,mcoicop.csv,,b917d0e3446628251e465e55989e5631011d1e422f0483bd8e82f93e3214ebb4,,,2026-08-03,sources/dosm/data/_vintage_log.csv
+cpi,2018,mcoicop.csv,,3b7f366569ee58deaae2fe3ab0697e8aa23c8cc663848ab7534fab8067ec9b8a,,,2026-12-16,sources/dosm/data/_vintage_log.csv
 cpi,2025,cpi_annual.csv,,e5c93a7a92971eb24730b1ea7312409014ddb073b50cc4a66f69446137e2f7d6,,,2026-11-05,sources/dosm/data/_vintage_log.csv
 cpi,2025,cpi_annual_inflation.csv,,9604b79f409331d4da8ead75b398de2a84a48200ec3dbd1fc219eb3cd66e4258,,,2026-11-05,sources/dosm/data/_vintage_log.csv
 cpi,2026-09,cpi_headline.csv,,37c54ca1499e32a94f8253ac9b3d33893f9ada06f49266e1fcd6e8cad692705c,,,2026-11-04,sources/dosm/data/_vintage_log.csv
 cpi,2026-09,cpi_headline_inflation.csv,,5ce755f683716782fe65b6f534f84e906e67e2b692e35c76c8370dc3779a1873,,,2026-11-05,sources/dosm/data/_vintage_log.csv
 cpi,2026-09,cpi_state.csv,,fd15b662b1a4a60cf034b2a7eeb8954a5d08de28441e61a5f897d876bbdb98ea,,,2026-11-04,sources/dosm/data/_vintage_log.csv
 cpi,2026-09,cpi_state_inflation.csv,,9f148fe71a1ca74591d5e732b9bb146727144178ce4966f0b918e39d8ca8c01e,,,2026-11-05,sources/dosm/data/_vintage_log.csv
+cpi,2026-10,cpi_headline.csv,,4940e345a4d9c3bb84b3c01c458220c9c908a733ccfa8156583f6e96390307bc,,,2026-12-16,sources/dosm/data/_vintage_log.csv
+cpi,2026-10,cpi_headline_inflation.csv,,f5881ed9de2041d2abcdc7cef1b2627c47dc3f89c39a0c3c7e60983d272d3d1a,,,2026-12-16,sources/dosm/data/_vintage_log.csv
+cpi,2026-10,cpi_state.csv,,50cb680d68f1d95fd37e8cb35a0c0b0de95609b163eec829692b8f3a3a9c3b21,,,2026-12-16,sources/dosm/data/_vintage_log.csv
+cpi,2026-10,cpi_state_inflation.csv,,33ad463e20c73670b0f183b3b5cd064152321137dc84cff16078689a1c2f1331,,,2026-12-16,sources/dosm/data/_vintage_log.csv
 cpi_detail,2026-09,cpi_core.csv,,ea2b27655dd15e05a5afb6246660919b3b3b920e203ce2c99d08fb5fbdc96842,,,2026-11-05,sources/dosm/data/_vintage_log.csv
 cpi_detail,2026-09,cpi_core_inflation.csv,,10455e77a7afe9b45bffa571bcfc75626c8f477c3012ff09af87754d11eb9799,,,2026-11-05,sources/dosm/data/_vintage_log.csv
 cpi_detail,2026-09,cpi_lowincome.csv,,2fe6ebdb093319a84473bb69790b488ab69c8c316d68478c8b3634c9f25ad2dd,,,2026-11-05,sources/dosm/data/_vintage_log.csv
 cpi_detail,2026-09,cpi_strata.csv,,68a3b5f4e295b47134bd75d2a1003013a64483462a6bcb9dd6c62be7f114335b,,,2026-11-05,sources/dosm/data/_vintage_log.csv
+cpi_detail,2026-10,cpi_core.csv,,d341504ffbb65aee28b927f9c7e858b2355cef0b639810c83adec202e70515f5,,,2026-12-16,sources/dosm/data/_vintage_log.csv
+cpi_detail,2026-10,cpi_core_inflation.csv,,864bf858bbd0c2eb8f2cc20d23a603c6bd0306290e12fbce9af434697cc164f7,,,2026-12-16,sources/dosm/data/_vintage_log.csv
+cpi_detail,2026-10,cpi_lowincome.csv,,6295785726592f84ebf26f7f35be3aed572e67c2437f5841072457fbab2ed53c,,,2026-12-16,sources/dosm/data/_vintage_log.csv
+cpi_detail,2026-10,cpi_strata.csv,,6efb20b63cdf67db5179bbabfac495f49287bc70fc22468283094560329dfe73,,,2026-12-16,sources/dosm/data/_vintage_log.csv
 crime_stats,2023-12-31 23:59,crime_district.csv,,800d488b426cd02f068179c626f7b4d2c5ba024f5b4b838fb0986fb7001c31be,,,,sources/dosm/data/_vintage_log.csv
 dewan_rakyat_hansard,2024-12-12,JBL12122024.pdf,https://www.parlimen.gov.my/files/jindex/pdf/JBL12122024.pdf,b12a7e6bf9026392212779985755527d5df6a0fb3182f11b762a134392bd5b60,45490970,2147,2026-11-05,sources/parliament/data/_documents_manifest.csv
 district_gdp,2020,gdp_district_real_supply.csv,,29699b9515a1302dfbeb7fdf6550ecbd3fe1cba40c0f3fbfbb09ce652b5d42c9,,,2026-11-05,sources/dosm/data/_vintage_log.csv
@@ -83,6 +92,7 @@ education_stats,2025,completion_school_district.csv,,2fc8cf37813e6811d0fad3319ee
 education_stats,2025,completion_school_state.csv,,f5de83487ffac290a98c1a7c0306ce75cc120248d2283511acbbd9b17648421b,,,2026-11-05,sources/dosm/data/_vintage_log.csv
 education_stats,2025,enrolment_school_district.csv,,341380e1f77d6da81a47638c09bf3414905958b91faacc7f2de03050bc9e72c6,,,,sources/dosm/data/_vintage_log.csv
 education_stats,2025,schools_district.csv,,22a8ac4b1fa4d5c52bb864f0228bd93aa37577640d7ebad32970b0f6131d7069,,,,sources/dosm/data/_vintage_log.csv
+education_stats,2025,schools_district.csv,,9aba7949c32ed2cc09864b0d7f1650c179e2762e5ba06ec5e07cbe0aeb4b7f07,,,,sources/dosm/data/_vintage_log.csv
 education_stats,2025,teachers_district.csv,,0608c35c0e89fff4bc651647bd653ec5321eb8d3a1378cead0f320ff270948fc,,,,sources/dosm/data/_vintage_log.csv
 emissions_inventory,2023,ghg_emissions.csv,,47894b6dde207adbb6655108ec39cba7e9efd8f32adcebc6386f8f3e0c9abc67,,,2026-11-05,sources/dosm/data/_vintage_log.csv
 energy_stats,2024,energy_consumption_sector.csv,,3097b7cabf0c457062799f0e80c3d6d4cd8f0a6b2524a91e7fa93b774fb76d76,,,2026-11-05,sources/dosm/data/_vintage_log.csv
@@ -151,11 +161,27 @@ industry_trade,2026-09,ppi_sitc.csv,,d0f498d963811905d53c1b7a5d3fd8a4df35b78fed0
 industry_trade,2026-09,trade_enduse_bec.csv,,1f2b76916d73203baa88fcc954e8805fc21301282089095d0880e33d36549378,,,2026-11-04,sources/dosm/data/_vintage_log.csv
 industry_trade,2026-09,trade_headline.csv,,21b2b6fb4f7103f92c942f4565431bc0a080b6ea19ba862949b2c2757bdad684,,,2026-11-04,sources/dosm/data/_vintage_log.csv
 industry_trade,2026-09,trade_sitc_1d.csv,,c3f6ec33addf120d3ba0b5547ad79387b13d7886fbb27bbb5ee09cc11c65ca2d,,,2026-11-04,sources/dosm/data/_vintage_log.csv
+industry_trade,2026-10,iowrt.csv,,a7cf1ad8bf22c2b8c1a436c0fbbe5a906188db8ecb03e510414930ad5b66c98f,,,2026-12-16,sources/dosm/data/_vintage_log.csv
+industry_trade,2026-10,iowrt_2d.csv,,174934ba80d224cab31e26a31b3d40dce2d2f4d9b66060acba9e8df22e14054e,,,2026-12-16,sources/dosm/data/_vintage_log.csv
+industry_trade,2026-10,iowrt_3d.csv,,8f5e87eb14e8bf0bc0c6db9425287b1d9a35f0be2dbcb66b94a8b2b871f8aa89,,,2026-12-16,sources/dosm/data/_vintage_log.csv
+industry_trade,2026-10,ipi.csv,,6ab128429b4027e039c2c4a571d3eb9d69318a77d041b1197371fea0157d9183,,,2026-12-16,sources/dosm/data/_vintage_log.csv
+industry_trade,2026-10,ipi_1d.csv,,c90a688a2a4240a53ec8bb4480db505b91da343b26fb2863157d72a7f8ad30d4,,,2026-12-16,sources/dosm/data/_vintage_log.csv
+industry_trade,2026-10,ipi_2d.csv,,2c3f10d8bfe86af400ecde44f26af3b46f2ad433e377776263087f45a9999e31,,,2026-12-16,sources/dosm/data/_vintage_log.csv
+industry_trade,2026-10,ipi_domestic.csv,,1dd34eb58c601e291a99c4d77e6be59bf7cd5dfc1056bf42235896a8ccbfd6a5,,,2026-12-16,sources/dosm/data/_vintage_log.csv
+industry_trade,2026-10,ipi_export.csv,,0271e6de6d695696ba3e7e6be69d6863d1d05687532b62993b33b29d9b726c05,,,2026-12-16,sources/dosm/data/_vintage_log.csv
+industry_trade,2026-10,ppi.csv,,968d53705d0f41030aaa16bab64b3091d4d43c6ddb3dbbdb87256147dd446d7c,,,2026-12-16,sources/dosm/data/_vintage_log.csv
+industry_trade,2026-10,ppi_1d.csv,,e518ebbf5d08b321074f65e2ffdbedb8782ce74157e5a5d867fc5ebc26976ff8,,,2026-12-16,sources/dosm/data/_vintage_log.csv
+industry_trade,2026-10,ppi_sitc.csv,,709c62649cc6615b1dab8a61638ce39accad5ebf4bc867859e9ec3f4cb17265b,,,2026-12-16,sources/dosm/data/_vintage_log.csv
+industry_trade,2026-10,trade_enduse_bec.csv,,f2617565ec4bfff16fda675f339478a5b5a92b9bed6fa885d4dba0a45b4e1bd3,,,2026-12-16,sources/dosm/data/_vintage_log.csv
+industry_trade,2026-10,trade_headline.csv,,59bf745439fed022155962acc9f27d74ba4a913646a5088bd023ebf0625a597c,,,2026-12-16,sources/dosm/data/_vintage_log.csv
+industry_trade,2026-10,trade_sitc_1d.csv,,6842e6f2f8c661496c0f3f925d851c867e9d4cc7aa5cc53be8a169a50742450a,,,2026-12-16,sources/dosm/data/_vintage_log.csv
 industry_trade,2026-Q2,bop_balance.csv,,604b72911c4b8a95372b66ab40b391ea64295c49ab318c7f47352200008f1a7d,,,2026-11-04,sources/dosm/data/_vintage_log.csv
+industry_trade,2026-Q2,fdi_flows.csv,,3195fd59adfe4da15c4392ce54074d071d8242053f9c1b92df443dc80093aa20,,,2026-12-16,sources/dosm/data/_vintage_log.csv
 industry_trade,2026-Q2,sppi.csv,,2e23de6de2b71021a7ed731dd22d942faa6bcb0fe0f89dc4043d6dbe2b0b2d5a,,,2026-11-04,sources/dosm/data/_vintage_log.csv
 industry_trade,2026-Q2,sppi_1d.csv,,63e66d9da924907fad54af5b8a4273cdea1f846c848282b43962ed5f19d3ca46,,,2026-11-04,sources/dosm/data/_vintage_log.csv
 industry_trade,2026-Q2,sppi_2d.csv,,0e49fa365de96a39ddf70a9e6b31d27b35562fad7fa94d5d81b1a7cc883f2b7b,,,2026-11-04,sources/dosm/data/_vintage_log.csv
 industry_trade,2026-Q2,sppi_3d.csv,,2359c0453a0fcc48c98c0c65830cea52f23a360e3f78468e0d2d6df555dee644,,,2026-11-04,sources/dosm/data/_vintage_log.csv
+industry_trade,2026-Q3,bop_balance.csv,,e9a9c47ecaa95e77e77b5a09470fdd3576a5c519c79f5b828434360507df9ff2,,,2026-12-16,sources/dosm/data/_vintage_log.csv
 lfs,2023,lfs_dun.csv,,79c9c7b0d7518017048a1a8fe5407ada066aa93e89ad4b0fbb2e0fcb1c50e2d9,,,2026-08-03,sources/dosm/data/_vintage_log.csv
 lfs,2023,lfs_parlimen.csv,,afd5aa1912980f4dd9dd3f36423d7e2e9953c0c8966c33a6b2b811792b3ed284,,,2026-08-03,sources/dosm/data/_vintage_log.csv
 lfs,2024,lfs_district.csv,,02fd36ea0ba49e3fa7abe131e969df499ad9c7930056cbaa064088470f240c93,,,2026-08-03,sources/dosm/data/_vintage_log.csv
@@ -165,14 +191,19 @@ lfs,2025,lfs_year.csv,,b6ae672ed51e0b923ae253e82b7a8233424eebd675534e6dec3540410
 lfs,2025,lfs_year_sex.csv,,c14ae825232092b73f45c200335f1672705a98d15c85870ccda93221aa212e17,,,2026-11-04,sources/dosm/data/_vintage_log.csv
 lfs,2026-06,lfs_month_duration.csv,,c28af0875d904f7a6fd642f1eae3ae29400499b61ea1d1a700b391d6785b9508,,,2026-11-04,sources/dosm/data/_vintage_log.csv
 lfs,2026-06,lfs_month_duration.csv,,33d7acce256e539190534b80bfde4d8b84c7158ab140aac6a25e4bc2d1adbe4d,,,2026-11-11,sources/dosm/data/_vintage_log.csv
+lfs,2026-06,lfs_month_duration.csv,,8685e9dcc8784cc463951a37ee3484580af9c6f6981898c4340ea4934a459bba,,,2026-12-16,sources/dosm/data/_vintage_log.csv
 lfs,2026-06,lfs_month_youth.csv,,27cb8d999c5990be190670c262fd27e89614fd9dc4d0ea296d121747a531dd65,,,2026-11-04,sources/dosm/data/_vintage_log.csv
 lfs,2026-06,lfs_month_youth.csv,,e60ee5649048c9ab23574afe41cda76b8f25b91c502a91c3b0ca9d3496aba502,,,2026-11-11,sources/dosm/data/_vintage_log.csv
+lfs,2026-06,lfs_month_youth.csv,,85255e0fc4ebca1e511a04c51ddc33f086ce131aadf26244e226c3a536b77844,,,2026-12-16,sources/dosm/data/_vintage_log.csv
 lfs,2026-08,lfs_month.csv,,8dc891d543a92eed7bfb1aee6f151f0c5254b3d864d4ee9b20ad837b90521bd9,,,2026-11-04,sources/dosm/data/_vintage_log.csv
 lfs,2026-08,lfs_month_sa.csv,,ceb5bf0d7733d5c250ae83bbb9345f20cd9348f0bd7a7f5b185130899e6baeef,,,2026-11-04,sources/dosm/data/_vintage_log.csv
 lfs,2026-08,lfs_month_status.csv,,0194feb7ee75220caf0ce85db71b3d56160fb8bd83f4db19111db422907c007d,,,2026-11-04,sources/dosm/data/_vintage_log.csv
 lfs,2026-09,lfs_month.csv,,d964aaf190f070f6925cc984a154d2274c3cc5eca2c95efd5ac3bcc89264169b,,,2026-11-11,sources/dosm/data/_vintage_log.csv
 lfs,2026-09,lfs_month_sa.csv,,132ac20e7937279d9a0d44ba025c6ee6c176f773d0c395b6e3206eaa5c6ec5ae,,,2026-11-11,sources/dosm/data/_vintage_log.csv
 lfs,2026-09,lfs_month_status.csv,,b63dbafae6cdd7d6676755cfb1bb23def31136cd55e0aec328079a497bc172d4,,,2026-11-11,sources/dosm/data/_vintage_log.csv
+lfs,2026-10,lfs_month.csv,,bf6eb3b3f9d887b5e7e6f9df08d6716cde61ff95c2aca112f6a8062ccae8c82d,,,2026-12-16,sources/dosm/data/_vintage_log.csv
+lfs,2026-10,lfs_month_sa.csv,,bbe4e6264af6c0ab20d14c72e1ce0a948b8a691920e70195e878bbf157750dfc,,,2026-12-16,sources/dosm/data/_vintage_log.csv
+lfs,2026-10,lfs_month_status.csv,,73eecbc869e4ec0c272bcd1d3dc1e87a009f3ce59a52453a0d1a9282503ed707,,,2026-12-16,sources/dosm/data/_vintage_log.csv
 lfs,2026-Q2,lfs_qtr.csv,,a567c89e496cbc61a21fca6ff8b6d79285a9a137f38d6df055267513c0e4b3aa,,,2026-11-04,sources/dosm/data/_vintage_log.csv
 lfs,2026-Q2,lfs_qtr_sru_age.csv,,147fee5ab0cfdad66341cc9ad67406ffbd75e576bacefbaddf20e9479d54e95d,,,2026-11-04,sources/dosm/data/_vintage_log.csv
 lfs,2026-Q2,lfs_qtr_sru_sex.csv,,9f2541f44fdf82e7ddbe7e36c7586cb70eed69185a1470d660dd51d41f19e121,,,2026-11-04,sources/dosm/data/_vintage_log.csv
@@ -622,6 +653,19 @@ national_accounts,2026-Q2,gdp_qtr_real_sa_demand.csv,,99a29df6f3bad2e70c3251e7d0
 national_accounts,2026-Q2,gdp_qtr_real_sa_supply.csv,,5c6508beccb84d3548894f9b9484b6fb55608ab1ed1a1056869c6ec110a172b9,,,2026-11-04,sources/dosm/data/_vintage_log.csv
 national_accounts,2026-Q2,gdp_qtr_real_supply.csv,,d304972b81fe1cd847691727e61a10b7fa925dbdbdca74f4de02319dbee3880b,,,2026-11-04,sources/dosm/data/_vintage_log.csv
 national_accounts,2026-Q2,gdp_qtr_real_supply_granular.csv,,abf5e6a893d4c4e58460b667f4577622e08626a4b31a0ded6b2446306b7a0c8c,,,2026-11-04,sources/dosm/data/_vintage_log.csv
+national_accounts,2026-Q3,gdp_qtr_nominal.csv,,2e55910080f21e14628ae3dcabea31fba42f7baf0e16b98e13b044152edf1b1a,,,2026-12-16,sources/dosm/data/_vintage_log.csv
+national_accounts,2026-Q3,gdp_qtr_nominal_demand.csv,,d681a912b78125bf78629195bd34d9c470989dd2e0cabaaa8f77267f75783222,,,2026-12-16,sources/dosm/data/_vintage_log.csv
+national_accounts,2026-Q3,gdp_qtr_nominal_demand_granular.csv,,8beb9172133a612ae21f961d9ecec4c3003a0136fbaf5335526c7c1c9df7222f,,,2026-12-16,sources/dosm/data/_vintage_log.csv
+national_accounts,2026-Q3,gdp_qtr_nominal_supply.csv,,f0c4f8e55ce4cdc983bc51528f4f0b059792e17274b064b8be358c290c99356e,,,2026-12-16,sources/dosm/data/_vintage_log.csv
+national_accounts,2026-Q3,gdp_qtr_nominal_supply_granular.csv,,e3554c4c1fa83eb03bb1f87620028058b6383227848c75c56a07d6652ac39883,,,2026-12-16,sources/dosm/data/_vintage_log.csv
+national_accounts,2026-Q3,gdp_qtr_real.csv,,38e3c191abfbe4045c9f6c3c6c96867a6ae115cb16d70ec3e1356cc839dc4f36,,,2026-12-16,sources/dosm/data/_vintage_log.csv
+national_accounts,2026-Q3,gdp_qtr_real_demand.csv,,d75657645624e5357846dc69444ed651068352b5b7bd0630b85f9dd78d427fcf,,,2026-12-16,sources/dosm/data/_vintage_log.csv
+national_accounts,2026-Q3,gdp_qtr_real_demand_granular.csv,,17fdc520586816315db1b24181ee6aa1ef445d83af06672d43d442f2c3fe1749,,,2026-12-16,sources/dosm/data/_vintage_log.csv
+national_accounts,2026-Q3,gdp_qtr_real_sa.csv,,b6bbde833d2a4e02456a2d46188ea1a640b801a9081404038e2b079376e04cc1,,,2026-12-16,sources/dosm/data/_vintage_log.csv
+national_accounts,2026-Q3,gdp_qtr_real_sa_demand.csv,,8f76cfcd959eff3003e9108d5f3a5eca2f3ad590c0643e2e8f2ca29a52be506c,,,2026-12-16,sources/dosm/data/_vintage_log.csv
+national_accounts,2026-Q3,gdp_qtr_real_sa_supply.csv,,dd002a3782ab4adaceddbcca578258746ee460faf019f031f45ba72302eea759,,,2026-12-16,sources/dosm/data/_vintage_log.csv
+national_accounts,2026-Q3,gdp_qtr_real_supply.csv,,15345e41f4f5ab4f69b5eb1d2f0c55bde87de5198d70059abde2b4e863c2eaac,,,2026-12-16,sources/dosm/data/_vintage_log.csv
+national_accounts,2026-Q3,gdp_qtr_real_supply_granular.csv,,5150ff5722ac443ea47b90fbfa4e6a3d51271b1011601c7cadf36ea4b17059f1,,,2026-12-16,sources/dosm/data/_vintage_log.csv
 pkkp,,2015_PENYATA_KEWANGAN_KERAJAAN_PERSEKUTUAN.pdf,,,,,,cited in sources/pkkp/data (no manifest yet)
 pkkp,,2020_PENYATA_KEWANGAN_KERAJAAN_PERSEKUTUAN.pdf,,,,,,cited in sources/pkkp/data (no manifest yet)
 pkkp,2009,2009_PENYATA_KEWANGAN_KERAJAAN_PERSEKUTUAN.pdf,https://www.anm.gov.my/images/dokumen/arkib/penyata-kewangan/2009_PENYATA_KEWANGAN_KERAJAAN_PERSEKUTUAN.pdf,860d81f768bae2954103937d33eb1e06a847b2d7011af3f77f1a253a29263540,8364734,274,2026-11-04,sources/pkkp/data/_documents_manifest.csv
@@ -649,6 +693,7 @@ productivity,2025,productivity_annual_priority.csv,,31030645f60fe605505cd15a75b9
 productivity,2025,productivity_state.csv,,42eee55649632e9187d27c60e9dd9107481dc4984bf48f9267e5df3816c0f4c4,,,2026-11-05,sources/dosm/data/_vintage_log.csv
 productivity,2025-Q4,productivity_lookup.csv,,efb406d08cbe4ae927f35949daf926f76d34f302bef7a911462b8652e7be6b9d,,,2026-08-03,sources/dosm/data/_vintage_log.csv
 productivity,2025-Q4,productivity_qtr.csv,,e835e86a1d286daa7a16d14dd5046e5c52f3e0b3d893f44f9658b7a85bca4ff8,,,2026-11-04,sources/dosm/data/_vintage_log.csv
+productivity,2025-Q4,productivity_qtr.csv,,1c4d48b4864b6c18cb2d392ef244e63a80e4814932441e876bd56b3cb40d9eb1,,,2026-12-16,sources/dosm/data/_vintage_log.csv
 river_water_quality,2024,water_pollution_basin.csv,,d602d162c35d9c86d1f074f01e3d62d3e6196247b0a2f6f8c48fa628cddc96c1,,,2026-11-05,sources/dosm/data/_vintage_log.csv
 rmk_targets,2021,rmk12.pdf,https://rmke12.ekonomi.gov.my/file/download/2021092721_rancangan_malaysia_kedua_belas.pdf?path=fileUpload/2021/09/2021092721_rancangan_malaysia_kedua_belas.pdf&name=Dokumen%20RMKe-12.pdf,763bdcd09acab8fb1bda6d21a476ddc0d8060647b2075d3e72e4b85ddb50e693,76663435,556,2026-11-05,sources/rmk/data/_documents_manifest.csv
 salaries_wages,2025,salaries_wages_2025.xlsx,https://storage.dosm.gov.my/labour/salaries_wages_2025.xlsx,cf50d5a11ab5a8e49ad37291b2ed11b01338a63907465e97b6455c61ea969e2e,272495,,2026-11-06,sources/dosm_reports/data/_documents_manifest.csv
